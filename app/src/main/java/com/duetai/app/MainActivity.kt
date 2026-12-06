@@ -572,7 +572,7 @@ fun App() {
                     val selected = tab == idx
                     Row(
                         Modifier.weight(1f).clip(RoundedCornerShape(50.dp))
-                            .background(if (selected) Brush.horizontalGradient(listOf(VioletA, FuchsiaA)) else Brush.solid(Color.Transparent))
+                            .background(if (selected) Brush.horizontalGradient(listOf(VioletA, FuchsiaA)) else Brush.horizontalGradient(listOf(Color.Transparent, Color.Transparent)))
                             .clickable { tab = idx }.padding(vertical = 9.dp),
                         horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically
                     ) {
@@ -891,7 +891,7 @@ fun SettingsScreen(
                 val (c1, c2) = if (idx == 0) VioletA to FuchsiaA else CyanB to EmeraldB
                 Row(
                     Modifier.weight(1f).clip(RoundedCornerShape(50.dp))
-                        .background(if (selected) Brush.horizontalGradient(listOf(c1, c2)) else Brush.solid(Color.Transparent))
+                        .background(if (selected) Brush.horizontalGradient(listOf(c1, c2)) else Brush.horizontalGradient(listOf(Color.Transparent, Color.Transparent)))
                         .clickable { side = idx; testResult = "" }.padding(vertical = 10.dp),
                     horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically
                 ) {
